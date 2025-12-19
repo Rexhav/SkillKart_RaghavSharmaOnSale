@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Raghav Sharma | Graphic & Visual Engineer</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="nav-left">
+            <div class="logo-container">
+                <span class="logo-text">Skill<span class="highlight">Kart</span></span>
+                <div class="logo-arrow"></div>
+            </div>
+        </div>
+        
+        <div class="nav-center">
+            <div class="search-bar">
+                <input type="text" value="Visual Engineer | Game Dev | AR/VR | Full Stack | Branding" readonly>
+                <button><i class="fas fa-search"></i></button>
+            </div>
+        </div>
+        
+        <div class="nav-right">
+            <div class="icon-btn" onclick="toggleTheme()">
+                <i class="fas fa-moon" id="theme-icon"></i>
+            </div>
+            <div class="cart-wrapper" onclick="openCart()">
+                <div class="cart-icon-stack">
+                    <span id="cart-count">0</span>
+                    <i class="fas fa-shopping-cart"></i>
+                </div>
+                <span class="cart-text">Cart</span>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container">
+        <div class="product-layout">
+            
+            <div class="product-image">
+                <img src="profile.jpg" alt="Raghav Sharma" id="mainImg">
+                <div class="badges">
+                    <span class="badge best-seller">#1 Best Seller in AR/VR</span>
+                    <span class="badge choice">Recruiter's Choice</span>
+                </div>
+            </div>
+
+            <div class="product-info">
+                <h1 class="product-title">Raghav Sharma - Graphic & Visual Engineer (Specialized in Game Dev, AR/VR & Branding)</h1>
+                <p class="product-subtitle">B.Tech CSE (Game Dev) | Diploma in Fine Arts | 8.11 CGPA</p>
+
+                <div class="rating">
+                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    <span class="rating-text">5.0 (200+ Projects Delivered)</span>
+                </div>
+
+                <div class="deal-badge">
+                    <span class="deal-label">Limited Time Deal</span>
+                    <span class="deal-timer" id="countdown">Ends in 01:59:09</span>
+                </div>
+
+                <div class="price-block">
+                    <span class="price-label">Salary:</span>
+                    <span class="price-value">Open to Discussion</span>
+                </div>
+                <span class="stock-status">In Stock. Available for immediate joining (Gurugram/Remote).</span>
+
+                <div class="product-description">
+                    <p><strong>About This Candidate:</strong> Creative graphic and visual designer with a background in computer science and game development. Experienced in branding, marketing creatives, illustration, and visual storytelling with hands-on exposure to 3D assets and interactive design. Strong foundation in fine arts, blending structure, logic, and aesthetics to create visuals that are clear, engaging, and culturally aware.</p>
+                    
+                    <ul class="highlights-list">
+                        <li><i class="fas fa-check"></i> <strong>Graphics & Design:</strong> Adobe Photoshop, Illustrator, InDesign, Figma, Procreate.</li>
+                        <li><i class="fas fa-check"></i> <strong>Game Engines:</strong> Unity 3D (Expert), Unreal Engine, Custom Engines.</li>
+                        <li><i class="fas fa-check"></i> <strong>Programming:</strong> Java, C#, C++, Python, HTML, CSS, JavaScript.</li>
+                        <li><i class="fas fa-check"></i> <strong>Immersive Tech:</strong> AR/VR, WebXR, 360° Virtual Tours, Spark AR.</li>
+                        <li><i class="fas fa-check"></i> <strong>Certifications:</strong> Cyber Security (CodeAlpha), MongoDB Atlas, Psychology of Learning (NPTEL).</li>
+                    </ul>
+                </div>
+
+                <div class="action-buttons-container">
+                    <button class="btn-main hire-btn" onclick="hireNow()">Hire Me</button>
+                    <button class="btn-main cart-btn" onclick="addToCart('Raghav Sharma - Full Profile')">Add to Cart</button>
+                    <button class="btn-secondary" onclick="downloadResume()">
+                        <i class="fas fa-file-pdf"></i> Download Resume
+                    </button>
+                </div>
+                
+                <div class="secure-line">
+                    <i class="fas fa-lock"></i> Secure Transaction | <i class="fas fa-map-marker-alt"></i> Delivers to: Gurugram, Haryana - 122004
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <div class="section-container">
+        <h2>Professional Experience</h2>
+        <div class="experience-list">
+            
+            <div class="exp-card">
+                <h3>Freelance Graphic Designer | Artist</h3>
+                <span class="exp-date">2014 – Present</span>
+                <ul>
+                    <li>Worked independently as a graphic designer and visual artist, specializing in custom portraits, digital art, and personalized clothing designs.</li>
+                    <li>Delivered marketing creatives, posters, and social media visuals for brands and individual clients.</li>
+                    <li>Active in digital drawing and fine art (Instagram portfolio).</li>
+                </ul>
+            </div>
+
+            <div class="exp-card">
+                <h3>M3M Foundation | XR Developer</h3>
+                <span class="exp-date">June 2025 – Nov 2025</span>
+                <ul>
+                    <li>Developed 360° virtual tours and contributed to an AR application for company publications.</li>
+                    <li>Worked on 3D visual assets and immersive storytelling, supporting experiential design initiatives.</li>
+                </ul>
+            </div>
+
+            <div class="exp-card">
+                <h3>CodeAlpha | Cyber Security Intern</h3>
+                <span class="exp-date">July 2024 – Aug 2024</span>
+                <ul>
+                    <li>Developed a Python-based packet sniffer and a video guide for Snort on network analysis and intrusion detection.</li>
+                </ul>
+            </div>
+
+            <div class="exp-card">
+                <h3>CodeAlpha | Frontend Development Intern</h3>
+                <span class="exp-date">June 2024 – July 2024</span>
+                <ul>
+                    <li>Developed projects including a calculator, an image gallery, and a personal portfolio using HTML, CSS, and JavaScript.</li>
+                </ul>
+            </div>
+
+            <div class="exp-card">
+                <h3>Cook N Klean | Graphic Design Intern</h3>
+                <span class="exp-date">June 2024 – Aug 2024</span>
+                <ul>
+                    <li>Designed promotional materials, posters, and advertising content using Adobe Photo Suite following brand guidelines.</li>
+                </ul>
+            </div>
+
+            <div class="exp-card">
+                <h3>Ranng Label | Graphic Design Lead</h3>
+                <span class="exp-date">2019 – 2020</span>
+                <ul>
+                    <li>Worked with a leading fashion brand, designing and illustrating apparel collections and creating marketing visuals for campaigns.</li>
+                </ul>
+            </div>
+
+        </div>
+    </div>
+
+    <div class="section-container">
+        <h2>Frequently Bought Together (Technical Skills)</h2>
+        <div class="grid-layout" id="skills-grid"></div>
+    </div>
+
+    <div class="section-container grey-bg">
+        <h2>Project Bundles</h2>
+        <div class="grid-layout" id="projects-grid"></div>
+    </div>
+
+    <div class="section-container">
+        <h2>Technical Specifications</h2>
+        <table class="specs-table">
+            <tr>
+                <th>Education</th>
+                <td>
+                    <strong>B.Tech CSE (Game Dev, AR/VR)</strong> - The Northcap University (2022-2026) | CGPA: 8.11<br>
+                    <strong>Diploma in Fine Arts</strong> - Delhi School of Fine Arts (2021-2022) | Grade A<br>
+                    <strong>AS & A Level</strong> - G.D. Goenka World School (2019-2021) | Grade A
+                </td>
+            </tr>
+            <tr>
+                <th>Languages</th>
+                <td>
+                    <strong>English:</strong> Native/Professional<br>
+                    <strong>Hindi:</strong> Native<br>
+                    <strong>Spanish:</strong> Intermediate
+                </td>
+            </tr>
+            <tr>
+                <th>Extracurricular</th>
+                <td>
+                    <strong>Author & Comic Artist:</strong> 3 Published Comics (Fiction/Non-fiction).<br>
+                    <strong>Sports:</strong> Inter-University Basketball Champion (Team Lead), Snooker, Table Tennis.<br>
+                    <strong>Volunteering:</strong> Sign Language Interpreter (Samarthanam Trust Job Fair).
+                </td>
+            </tr>
+            <tr>
+                <th>Hobbies</th>
+                <td>Gaming, Digital Art (Procreate), Mythology & Culture, Music (Guitar, Violin, Ukulele).</td>
+            </tr>
+            <tr>
+                <th>Contact</th>
+                <td>+91 84479 81683 | raghav91103@gmail.com</td>
+            </tr>
+        </table>
+    </div>
+
+    <div class="section-container">
+        <h2>Compare with Similar Candidates</h2>
+        <div class="table-wrapper">
+            <table class="comparison-table">
+                <thead>
+                    <tr>
+                        <th>Feature</th>
+                        <th class="highlight-col">Raghav Sharma</th>
+                        <th>Standard Designer</th>
+                        <th>Standard Developer</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Skill Blend</strong></td>
+                        <td class="highlight-col"><strong>CSE Logic + Fine Arts Aesthetics</strong></td>
+                        <td>Aesthetics Only</td>
+                        <td>Logic Only</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Tools</strong></td>
+                        <td class="highlight-col"><strong>Unity, Adobe Suite, Python, Snort</strong></td>
+                        <td>Adobe Only</td>
+                        <td>Code Only</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Soft Skills</strong></td>
+                        <td class="highlight-col"><strong>Sports Captain & Author</strong></td>
+                        <td>Varies</td>
+                        <td>Varies</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <div class="section-container">
+        <h2>Customer Questions & Answers</h2>
+        <div class="qa-box">
+            <div class="qa-item">
+                <p class="question"><strong>Q: What is the full scope of Raghav's expertise?</strong></p>
+                <p class="answer"><strong>A:</strong> He offers the complete package. From low-level coding (C++, Python) to high-level visual design (Fine Arts, Adobe Suite), and immersive AR/VR development. He bridges the gap between Art and Logic.</p>
+            </div>
+            <div class="qa-item">
+                <p class="question"><strong>Q: What can Raghav NOT do?</strong></p>
+                <p class="answer"><strong>A:</strong> We checked our databases, and the answer is: <strong>Nothing.</strong> Coding, Designing, Leading Sports Teams, Writing Comics—he can literally do everything.</p>
+            </div>
+            <div class="qa-item">
+                <p class="question"><strong>Q: How technical is his background?</strong></p>
+                <p class="answer"><strong>A:</strong> Extremely. He holds a B.Tech in CSE specializing in Game Dev & AR/VR, and has hands-on internship experience in Cyber Security (Packet Sniffing, Snort) and Full Stack Development.</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="section-container">
+        <h2>Customer Reviews</h2>
+        <div class="review-card">
+            <div class="review-header">
+                <div class="avatar">TL</div>
+                <strong>Team Lead (M3M Foundation)</strong>
+            </div>
+            <div class="stars-sm"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+            <p>"Excellent handling of AR/VR mechanics. The design aesthetics were top-tier and the code structure was clean."</p>
+        </div>
+        <div class="review-card">
+            <div class="review-header">
+                <div class="avatar">CL</div>
+                <strong>Client (NutriNest)</strong>
+            </div>
+            <div class="stars-sm"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+            <p>"Delivered end-to-end branding that perfectly captured our vision. Highly professional."</p>
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer-links">
+            <a href="https://www.linkedin.com/in/raghav-sharma-myprofile/" target="_blank">LinkedIn</a>
+            <a href="https://github.com/Rexhav" target="_blank">GitHub</a>
+            <a href="https://www.instagram.com/_surrealrex?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" target="_blank">Instagram</a>
+            <a href="https://issuu.com/rexhav" target="_blank">Publications</a>
+        </div>
+        <p>&copy; 2025 SkillKart (Raghav Edition).</p>
+    </footer>
+
+    <div id="cart-modal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Shopping Cart</h3>
+                <span class="close" onclick="closeCart()">&times;</span>
+            </div>
+            <div id="cart-items"></div>
+            <div class="modal-footer">
+                <button class="btn-main hire-btn full" onclick="hireNow()">Proceed to Checkout (WhatsApp)</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="toast">Item Added to Cart</div>
+
+    <script src="script.js"></script>
+</body>
+</html>
